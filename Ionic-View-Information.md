@@ -1,7 +1,7 @@
 # Running the project from Ionic View
 
 ## To run the project on Ionic View:
-Download and run Ionic View on your mobile device Link
+Download and run Ionic View on your mobile device: [http://view.ionic.io/](http://view.ionic.io/)
 
 Find the petbook app via id: ec3b247c
 
